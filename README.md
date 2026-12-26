@@ -1,0 +1,2 @@
+# Lingo-Bridge
+Privacy Policy
